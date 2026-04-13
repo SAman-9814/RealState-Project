@@ -79,10 +79,10 @@ const Navbar = () => {
           </a>
           <a
             onClick={() => setShowMobileMenu(false)}
-            href="#Testimonails"
+            href="#Testimonials"
             className="px-4 py-2 rounded-full inline-block"
           >
-            Testimonails
+            Testimonials
           </a>
         </ul>
       </div>
